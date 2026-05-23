@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[87070,["/propozice-pujcovna-albet-next/_next/static/chunks/0k1ue8v-zilnd.js","/propozice-pujcovna-albet-next/_next/static/chunks/04bx5m9jkhsnj.js"],"ViewportBoundary"]
+3:I[87070,["/propozice-pujcovna-albet-next/_next/static/chunks/0k1ue8v-zilnd.js","/propozice-pujcovna-albet-next/_next/static/chunks/04bx5m9jkhsnj.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Půjčovna ALBET | Stavební mechanizace · Praha 5 Radotín · od 2002"}],["$","meta","1",{"name":"description","content":"Půjčovna a servis nářadí, strojů a stavební mechanizace v Praze 5 — Radotíně. Bourací kladiva BOSCH, vrtačky NAREX, hutnící technika, zahradní stroje, topidla. Kontejnerová doprava, hydraulická ruka, servis a opravy."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"NK_-4KD6u9A3DM0ypDaEB"}
